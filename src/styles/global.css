@@ -1,0 +1,18 @@
+:root {
+    --bg: #0f172a;
+    --primary: #38bdf8;
+    --text: #e5e7eb;
+  }
+  
+  body {
+    background: var(--bg);
+    color: var(--text);
+  }
+  
+  .project-card {
+    background: #020617;
+    border-radius: 16px;
+    padding: 1.5rem;
+    cursor: pointer;
+  }
+  
